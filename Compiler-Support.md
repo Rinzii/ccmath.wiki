@@ -13,8 +13,8 @@ The following tables present compiler support for functions implemented within c
 <div class="ccmath-table basic-table">
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
-|          |     |       |      |             |           |                |
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
+| Abs      |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 
@@ -27,7 +27,7 @@ The following tables present compiler support for functions implemented within c
 
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
@@ -38,7 +38,7 @@ The following tables present compiler support for functions implemented within c
 ## Exponential Module
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
@@ -50,7 +50,7 @@ The following tables present compiler support for functions implemented within c
 ## Float Manipulation Module
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
@@ -62,7 +62,7 @@ The following tables present compiler support for functions implemented within c
 ## Hyperbolic Module
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
@@ -75,7 +75,7 @@ The following tables present compiler support for functions implemented within c
 ## Nearest Module
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
@@ -88,7 +88,7 @@ The following tables present compiler support for functions implemented within c
 ## Power Module
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
@@ -101,7 +101,7 @@ The following tables present compiler support for functions implemented within c
 ## Special Functions Module
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
@@ -114,7 +114,7 @@ The following tables present compiler support for functions implemented within c
 ## Trigonometric Modules
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
@@ -127,7 +127,7 @@ The following tables present compiler support for functions implemented within c
 ## Misc Functions Module
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|----------|-----|-------|------|-------------|-----------|----------------|
+|:--------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
