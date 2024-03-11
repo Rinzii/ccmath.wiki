@@ -10,16 +10,21 @@ The following tables present compiler support for functions implemented within c
 
 ## Basic Module
 
+<div class="ccmath-table basic-table">
+
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
 |----------|-----|-------|------|-------------|-----------|----------------|
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 |          |     |       |      |             |           |                |
 
+</div>
+
 > Last Updated: Mar 11, 2024
 
 
 ## Compare Module
+
 
 | Function | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
 |----------|-----|-------|------|-------------|-----------|----------------|
