@@ -7,7 +7,7 @@
 
 The following tables present compiler support for functions implemented within ccmath:
 
-_Key: * = Lowest tested version_
+_* = Lowest tested version_
 
 
 ## Basic Module
