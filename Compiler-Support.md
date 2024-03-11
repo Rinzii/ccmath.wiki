@@ -12,51 +12,51 @@ _* = Lowest tested version_
 
 ## Basic Module
 
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-| Abs            |     |       |      |             |           |                |
-| fdim           |     |       |      |             |           |                |
-| fma            |     |       |      |             |           |                |
-| fmod           |     |       |      |             |           |                |
-| (f)max         |     |       |      |             |           |                |
-| (f)min         |     |       |      |             |           |                |
-| remainder      |     |       |      |             |           |                |
-| remquo         |     |       |      |             |           |                |
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+| abs            | 7.1 | 5     | 19.14* |             | 2021.4    | 22.7*          |
+| fdim           |     |       |        |             |           |                |
+| fma            |     |       |        |             |           |                |
+| fmod           |     |       |        |             |           |                |
+| (f)max         |     |       |        |             |           |                |
+| (f)min         |     |       |        |             |           |                |
+| remainder      |     |       |        |             |           |                |
+| remquo         |     |       |        |             |           |                |
 
 > Last Updated: Mar 11, 2024
 
 
 ## Compare Module
 
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-| fpclassify     |     |       |      |             |           |                |
-| isfinite       |     |       |      |             |           |                |
-| isgreater      |     |       |      |             |           |                |
-| isgreaterequal |     |       |      |             |           |                |
-| isinf          |     |       |      |             |           |                |
-| isless         |     |       |      |             |           |                |
-| islessequal    |     |       |      |             |           |                |
-| islessgreater  |     |       |      |             |           |                |
-| isnan          |     |       |      |             |           |                |
-| isnormal       |     |       |      |             |           |                |
-| isunordered    |     |       |      |             |           |                |
-| signbit        |     |       |      |             |           |                |
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+| fpclassify     |     |       |        |             |           |                |
+| isfinite       |     |       |        |             |           |                |
+| isgreater      |     |       |        |             |           |                |
+| isgreaterequal |     |       |        |             |           |                |
+| isinf          |     |       |        |             |           |                |
+| isless         |     |       |        |             |           |                |
+| islessequal    |     |       |        |             |           |                |
+| islessgreater  |     |       |        |             |           |                |
+| isnan          | 7.1 | 5     | 19.14* |             | 2021.4    | 22.7*          |
+| isnormal       |     |       |        |             |           |                |
+| isunordered    |     |       |        |             |           |                |
+| signbit        |     |       |        |             |           |                |
 
 > Last Updated: Mar 11, 2024
 
 
 ## Exponential Module
 
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-| exp            |     |       |      |             |           |                |
-| exp2           |     |       |      |             |           |                |
-| expm1          |     |       |      |             |           |                |
-| log            |     |       |      |             |           |                |
-| log1p          |     |       |      |             |           |                |
-| log2           |     |       |      |             |           |                |
-| log10          |     |       |      |             |           |                |
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+| exp            |     |       |        |             |           |                |
+| exp2           |     |       |        |             |           |                |
+| expm1          |     |       |        |             |           |                |
+| log            |     |       |        |             |           |                |
+| log1p          |     |       |        |             |           |                |
+| log2           |     |       |        |             |           |                |
+| log10          |     |       |        |             |           |                |
 
 > Last Updated: Mar 11, 2024
 
@@ -64,16 +64,16 @@ _* = Lowest tested version_
 
 ## Float Manipulation Module
 
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-| copysign       |     |       |      |             |           |                |
-| frexp          |     |       |      |             |           |                |
-| ilogb          |     |       |      |             |           |                |
-| ldexp          |     |       |      |             |           |                |
-| logb           |     |       |      |             |           |                |
-| modf           |     |       |      |             |           |                |
-| nextafter      |     |       |      |             |           |                |
-| scalbn         |     |       |      |             |           |                |
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+| copysign       |     |       |        |             |           |                |
+| frexp          |     |       |        |             |           |                |
+| ilogb          |     |       |        |             |           |                |
+| ldexp          |     |       |        |             |           |                |
+| logb           |     |       |        |             |           |                |
+| modf           |     |       |        |             |           |                |
+| nextafter      |     |       |        |             |           |                |
+| scalbn         |     |       |        |             |           |                |
 
 > Last Updated: Mar 11, 2024
 
@@ -81,14 +81,14 @@ _* = Lowest tested version_
 
 ## Hyperbolic Module
 
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-| acosh          |     |       |      |             |           |                |
-| asinh          |     |       |      |             |           |                |
-| atanh          |     |       |      |             |           |                |
-| cosh           |     |       |      |             |           |                |
-| sinh           |     |       |      |             |           |                |
-| tanh           |     |       |      |             |           |                |
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+| acosh          |     |       |        |             |           |                |
+| asinh          |     |       |        |             |           |                |
+| atanh          |     |       |        |             |           |                |
+| cosh           |     |       |        |             |           |                |
+| sinh           |     |       |        |             |           |                |
+| tanh           |     |       |        |             |           |                |
 
 > Last Updated: Mar 11, 2024
 
@@ -96,15 +96,14 @@ _* = Lowest tested version_
 
 
 ## Nearest Module
-
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-| ceil           |     |       |      |             |           |                |
-| floor          |     |       |      |             |           |                |
-| nearbyint      |     |       |      |             |           |                |
-| rint           |     |       |      |             |           |                |
-| round          |     |       |      |             |           |                |
-| trunc          |     |       |      |             |           |                |
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+| ceil           |     |       |        |             |           |                |
+| floor          |     |       |        |             |           |                |
+| nearbyint      |     |       |        |             |           |                |
+| rint           |     |       |        |             |           |                |
+| round          |     |       |        |             |           |                |
+| trunc          |     |       |        |             |           |                |
 
 > Last Updated: Mar 11, 2024
 
@@ -113,12 +112,12 @@ _* = Lowest tested version_
 
 ## Power Module
 
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-| cbrt           |     |       |      |             |           |                |
-| hypot          |     |       |      |             |           |                |
-| pow            |     |       |      |             |           |                |
-| sqrt           |     |       |      |             |           |                |
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+| cbrt           |     |       |        |             |           |                |
+| hypot          |     |       |        |             |           |                |
+| pow            |     |       |        |             |           |                |
+| sqrt           |     |       |        |             |           |                |
 
 > Last Updated: Mar 11, 2024
 
@@ -127,12 +126,30 @@ _* = Lowest tested version_
 
 ## Special Functions Module
 
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
+|                |     |       |        |             |           |                |
 
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-|                |     |       |      |             |           |                |
-|                |     |       |      |             |           |                |
-|                |     |       |      |             |           |                |
 
 
 > Last Updated: Mar 11, 2024
@@ -142,15 +159,15 @@ _* = Lowest tested version_
 
 ## Trigonometric Modules
 
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-| acos           |     |       |      |             |           |                |
-| asin           |     |       |      |             |           |                |
-| atan           |     |       |      |             |           |                |
-| atan2          |     |       |      |             |           |                |
-| cos            |     |       |      |             |           |                |
-| sin            |     |       |      |             |           |                |
-| tan            |     |       |      |             |           |                |
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+| acos           |     |       |        |             |           |                |
+| asin           |     |       |        |             |           |                |
+| atan           |     |       |        |             |           |                |
+| atan2          |     |       |        |             |           |                |
+| cos            |     |       |        |             |           |                |
+| sin            |     |       |        |             |           |                |
+| tan            |     |       |        |             |           |                |
 
 > Last Updated: Mar 11, 2024
 
@@ -159,10 +176,10 @@ _* = Lowest tested version_
 
 ## Misc Functions Module
 
-| Function       | GCC | Clang | MSVC | Apple Clang | Intel C++ | Nvidia HPC C++ |
-|:--------------:|:---:|:-----:|:----:|:-----------:|:---------:|:--------------:|
-| gamma          |     |       |      |             |           |                |
-| lerp           |     |       |      |             |           |                |
-| lgamma         |     |       |      |             |           |                |
+| Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
+|:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
+| gamma          |     |       |        |             |           |                |
+| lerp           |     |       |        |             |           |                |
+| lgamma         |     |       |        |             |           |                |
 
 > Last Updated: Mar 11, 2024
