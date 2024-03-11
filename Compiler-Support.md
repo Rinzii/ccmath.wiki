@@ -2,7 +2,7 @@ The following tables present compiler support for functions implemented within c
 
 
 > [!WARNING]
-> CCMath is tested on little-endian based systems and has not been tested on big-endian based systems. There is currently zero guarantee for support for big-endian based systems.
+> CCMath is tested on little-endian based systems and has not been tested on big-endian based systems. There is currently zero guarantee for support for big-endian based systems at this time.
 
 ## Basic Module
 
