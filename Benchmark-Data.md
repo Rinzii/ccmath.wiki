@@ -1,5 +1,5 @@
 > Benchmark data is currently very basic and is only placed here as a placeholder until more comprehensive benchmarks can be down on a powerful system.
-
+```
 2024-03-13T06:33:19-04:00
 Run on (20 X 1568.77 MHz CPU s)
 CPU Caches:
@@ -76,3 +76,4 @@ BM_std_log2/4096                  14.6 ns         14.6 ns     47904795
 BM_std_log2/65536                 14.7 ns         14.7 ns     47824774
 BM_std_log2_BigO                 14.66 (1)       14.63 (1)  
 BM_std_log2_RMS                      0 %             0 %    
+```
