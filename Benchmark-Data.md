@@ -1,3 +1,4 @@
+> [!IMPORTANT]
 > Benchmark data is currently very basic and is only placed here as a placeholder until more comprehensive benchmarks can be done on a powerful system.
 
 > [!NOTE]
