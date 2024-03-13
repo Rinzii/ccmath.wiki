@@ -1,4 +1,8 @@
 > Benchmark data is currently very basic and is only placed here as a placeholder until more comprehensive benchmarks can be down on a powerful system.
+
+> [!NOTE]
+> All rand benchmarks are seeded using `std::mt19937` using the seed `937162211`.
+
 ```
 2024-03-13T06:40:24-04:00
 Run on (20 X 1790.21 MHz CPU s)
