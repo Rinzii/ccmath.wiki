@@ -4,8 +4,13 @@
 > [!NOTE]
 > The compiler support table is not currently complete as some functions have not yet been implemented in CCMath or have not yet been tested on the lowest supported compiler versions yet.
 
+> [!NOTE]
+> All functions tested using compilers on x86_64 systems. This should not effect compiler support.
+
 
 The following tables present compiler support for functions implemented within ccmath:
+
+
 
 _* = Lowest tested version_
 
@@ -15,15 +20,15 @@ _* = Lowest tested version_
 | Function       | GCC | Clang | MSVC   | Apple Clang | Intel C++ | Nvidia HPC C++ |
 |:--------------:|:---:|:-----:|:------:|:-----------:|:---------:|:--------------:|
 | abs            | 7.1 | 5     | 19.14* |             | 2021.4    | 22.7*          |
-| fdim           |     |       |        |             |           |                |
+| fdim           | 7.1 | 5     | 19.14* |             | 2021.4    | 22.7*          |
 | fma            |     |       |        |             |           |                |
 | fmod           |     |       |        |             |           |                |
-| (f)max         |     |       |        |             |           |                |
-| (f)min         |     |       |        |             |           |                |
+| (f)max         | 7.1 | 5     | 19.14* |             | 2021.4    | 22.7*          |
+| (f)min         | 7.1 | 5     | 19.24* |             | 2021.4    | 22.7*          |
 | remainder      |     |       |        |             |           |                |
 | remquo         |     |       |        |             |           |                |
 
-> Last Updated: Mar 11, 2024
+> Last Updated: Apr 27, 2024
 
 
 ## Compare Module
